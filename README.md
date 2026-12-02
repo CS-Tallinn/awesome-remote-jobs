@@ -87,6 +87,7 @@ A curated list of awesome companies that support remote work from Georgia
 - [employ.work](https://employ.work)
 - [Matcha](https://matcha.fm/)
 - [FoundRole](https://www.foundrole.com)
+- [AI Training Pay](https://www.aitrainingpay.com/) - remote AI training jobs from 16 platforms, with listed pay
 
 ## Look up company details
 - [crunchbase](https://www.crunchbase.com)
