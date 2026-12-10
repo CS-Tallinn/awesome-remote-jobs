@@ -95,6 +95,7 @@ A curated list of awesome companies that support remote work from Georgia
 
 ## Resume Builders
 - [rxresu.me](https://rxresu.me)
+- [CareerBoom](https://careerboom.ai) - AI career agent that finds jobs, tailors ATS resumes and cover letters, and applies with your approval.
 
 ## Interview Prep Guides
 - [techinterviewhandbook.org](https://www.techinterviewhandbook.org)
